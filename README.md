@@ -6,7 +6,7 @@
 
 **Docker Hub:** jahnavi2017 
 
-**GitHub Fork:** https://github.com/JahnaviSingh2005/SSED-ESE-Set-A/blob/main/README.md
+**GitHub Fork:** https://github.com/JahnaviSingh2005/SSED-ESE-Set-A
 **Cluster:** Minikube
 
 ---
