@@ -1,8 +1,8 @@
 # SSED AI316B — ESE Set A: Online Bookstore on Kubernetes
 
-**Name:** Devansh Rai  
-**Roll No:** 2400291520097  
-**Docker Hub:** adidev001  
+**Name:** Jahnavi Singh
+**Roll No:** 2400291520131(ai b)
+**Docker Hub:** jahnavi2017 
 **GitHub Fork:** https://github.com/adidev001/SSED-ESE-Set-A  
 **Cluster:** Minikube
 
