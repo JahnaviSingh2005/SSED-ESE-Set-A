@@ -3,7 +3,7 @@
 **Name:** Jahnavi Singh
 **Roll No:** 2400291520131(ai b)
 **Docker Hub:** jahnavi2017 
-**GitHub Fork:** https://github.com/adidev001/SSED-ESE-Set-A  
+**GitHub Fork:** https://github.com/JahnaviSingh2005/SSED-ESE-Set-A/blob/main/README.md
 **Cluster:** Minikube
 
 ---
