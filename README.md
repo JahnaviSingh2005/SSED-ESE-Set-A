@@ -360,8 +360,8 @@ docker push $DOCKERHUB_USER/bookstore-frontend:$IMAGE_TAG
 
 # 3. Update manifests with your Docker Hub username (replace literal placeholder)
 # Edit k8s/backend-deployment.yaml and k8s/frontend-deployment.yaml:
-#   image: adidev001/bookstore-backend:latest
-#   image: adidev001/bookstore-frontend:latest
+#   image: jahnavi2017/bookstore-backend:latest
+#   image: jahnavi2017/bookstore-frontend:latest
 
 # 4. Deploy application
 kubectl apply -f k8s/namespace.yaml
