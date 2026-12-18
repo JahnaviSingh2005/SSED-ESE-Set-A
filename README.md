@@ -107,7 +107,7 @@ A three-tier Online Bookstore deployed to Kubernetes:
 Set shell variables for convenience:
 
 ```bash
-export DOCKERHUB_USER=adidev001
+export DOCKERHUB_USER=jahnavi2017
 export IMAGE_TAG=latest
 ```
 
