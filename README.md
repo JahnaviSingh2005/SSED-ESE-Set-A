@@ -345,7 +345,7 @@ Wait ~3 minutes for the alert to transition Pending → Firing.
 
 ```bash
 # 0. Configure placeholders
-export DOCKERHUB_USER=adidev001
+export DOCKERHUB_USER=jahnavi2017
 export IMAGE_TAG=latest
 
 # 1. Verify repo
